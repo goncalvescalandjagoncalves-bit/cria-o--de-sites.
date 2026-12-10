@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10251d">
+  <meta name="description" content="Agência de Criação de Sites em Angola. Criamos websites profissionais para empresas, hotéis, lojas e restaurantes. Peça o seu orçamento pelo WhatsApp.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_AO">
+  <meta property="og:title" content="Agência Digital | Criação de Sites em Angola">
+  <meta property="og:description" content="Sites modernos e profissionais para empresas, hotéis, lojas e restaurantes. Fale connosco pelo WhatsApp.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Agência Digital | Criação de Sites em Angola</title>
+
+  <style>
+    :root{--green:#10251d;--green2:#1c4534;--gold:#d6ad64;--white:#fff;--cream:#f7f6f1;--text:#303b35;--muted:#747e77}
+    *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--text);line-height:1.6}
+    a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}button{cursor:pointer}
+    .container{width:90%;max-width:1150px;margin:auto}
+    header{background:var(--green);color:white;position:sticky;top:0;z-index:1000;box-shadow:0 3px 15px #0002}
+    .navbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{color:var(--gold);font-size:19px;font-weight:800;letter-spacing:.5px}
+    .logo span{display:block;color:white;font-size:10px;letter-spacing:3px;font-weight:normal}
+    nav{display:flex;align-items:center;gap:20px}
+    nav a{font-size:13px;transition:.3s}nav a:hover{color:var(--gold)}
+    .menu-button{display:none;background:none;color:white;border:0;font-size:29px}
+    .btn{display:inline-block;padding:13px 23px;background:var(--gold);color:var(--green);font-weight:bold;border-radius:5px;border:1px solid var(--gold);transition:.25s;text-align:center}
+    .btn:hover{background:transparent;color:var(--gold);transform:translateY(-2px)}
+    .btn-outline{background:transparent;color:white;border-color:white}.btn-outline:hover{background:white;color:var(--green)}
+    .hero{background:linear-gradient(90deg,rgba(9,31,22,.96),rgba(9,31,22,.75)),url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85") center/cover;min-height:570px;display:flex;align-items:center;color:white}
+    .hero-content{max-width:700px;padding:80px 0}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:bold}
+    .hero h1{font-size:clamp(37px,6vw,65px);line-height:1.12;margin:22px 0}.hero h1 span{color:var(--gold)}
+    .hero p{color:#e1e6e2;max-width:570px;margin-bottom:30px;font-size:17px}
+    .hero-buttons{display:flex;flex-wrap:wrap;gap:13px}
+    section{padding:85px 0}.section-heading{text-align:center;margin-bottom:45px}
+    .section-heading small{color:var(--green2);letter-spacing:3px;font-weight:bold;font-size:12px}
+    .section-heading h2{color:var(--green);font-size:clamp(27px,4vw,38px);margin:10px 0}
+    .section-heading p{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px}
+    .about-image img{width:100%;height:390px;object-fit:cover;border-radius:10px}
+    .about-text h2{color:var(--green);font-size:34px;line-height:1.2;margin:15px 0}
+    .about-text p{color:var(--muted);margin-bottom:18px}
+    .services{background:white}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .service-card{padding:30px 25px;background:var(--cream);border-radius:9px;border-bottom:3px solid transparent;transition:.3s}
+    .service-card:hover{border-color:var(--gold);transform:translateY(-5px)}
+    .service-icon{font-size:34px;margin-bottom:15px}.service-card h3{color:var(--green);margin-bottom:10px}
+    .service-card p{color:var(--muted);font-size:14px}
+    .projects{background:#f0eee6}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}
+    .project-card{background:white;border-radius:9px;overflow:hidden;box-shadow:0 5px 20px #0000000c}
+    .project-card img{width:100%;height:220px;object-fit:cover}
+    .project-info{padding:22px}.project-info h3{color:var(--green);margin-bottom:8px}
+    .project-info p{font-size:14px;color:var(--muted)}
+    .project-label{display:inline-block;color:#82612e;background:#f5ebd7;padding:5px 10px;border-radius:20px;font-size:11px;margin-bottom:12px}
+    .pricing{background:white}.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .price-card{padding:32px 24px;background:var(--cream);border-radius:9px;border:1px solid #e5e4dc}
+    .price-card.featured{background:var(--green);color:white;border:2px solid var(--gold);transform:translateY(-8px)}
+    .price-card h3{font-size:21px;color:var(--green)}.price-card.featured h3{color:var(--gold)}
+    .price-value{font-size:29px;font-weight:bold;margin:15px 0}.price-card ul{list-style:none;margin:22px 0}
+    .price-card li{margin-bottom:11px;font-size:14px}.price-card li::before{content:"✓ ";color:var(--green2);font-weight:bold}
+    .price-card.featured li::before{color:var(--gold)}.price-card .btn{width:100%}
+    .contact{background:var(--green);color:white}.contact .section-heading h2{color:white}
+    .contact .section-heading p{color:#d3ddd5}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px}
+    .contact-info h3{color:var(--gold);font-size:25px;margin-bottom:15px}
+    .contact-info p{color:#d3ddd5;margin-bottom:18px}.contact-item{margin:20px 0;color:white}
+    .contact-form{background:white;color:var(--text);padding:30px;border-radius:10px}
+    .contact-form label{display:block;font-weight:bold;margin:13px 0 6px}
+    .contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:5px;font-size:14px}
+    .contact-form textarea{resize:vertical;min-height:110px}.contact-form button{width:100%;margin-top:20px}
+    .social-area{margin-top:28px}.social-area h4{color:var(--gold);margin-bottom:12px}
+    .social-buttons{display:flex;flex-wrap:wrap;gap:10px}
+    .social-btn{display:inline-block;padding:10px 14px;border:1px solid #ffffff70;border-radius:5px;color:white;font-size:13px;background:transparent}
+    .social-btn:hover{background:white;color:var(--green)}
+    footer{background:#091a13;color:white;padding:35px 0;text-align:center}
+    footer .logo{margin-bottom:12px}footer p{color:#bdc9c0;font-size:13px;margin:6px 0}
+    .footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin:15px 0}
+    .footer-links a{font-size:13px;color:#e3e9e4}.footer-links a:hover{color:var(--gold)}
+    .whatsapp{position:fixed;right:20px;bottom:20px;width:57px;height:57px;background:#20c767;color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:29px;box-shadow:0 4px 15px #0004;z-index:1001}
+    .whatsapp:hover{transform:scale(1.08)}
+    .notice{font-size:12px;color:var(--muted);margin-top:16px}
+    @media(max-width:900px){nav{gap:12px}nav a{font-size:12px}.service-grid,.project-grid,.price-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:25px}}
+    @media(max-width:650px){
+      .navbar{min-height:68px}.menu-button{display:block}
+      nav{display:none;position:absolute;top:68px;left:0;width:100%;background:var(--green);padding:22px 6%;flex-direction:column;align-items:flex-start;box-shadow:0 8px 15px #0003}
+      nav.active{display:flex}nav a{font-size:15px;padding:6px 0}
+      .hero{min-height:520px}.hero-content{padding:65px 0}section{padding:60px 0}
+      .about-grid,.contact-grid{grid-template-columns:1fr}.about-image img{height:280px}
+      .service-grid,.project-grid,.price-grid{grid-template-columns:1fr}.price-card.featured{transform:none}
+      .contact-form{padding:22px}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <a href="#inicio" class="logo">AGÊNCIA DIGITAL<span>CRIAÇÃO DE SITES</span></a>
+    <button class="menu-button" id="menuButton" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav id="menu" aria-label="Menu principal">
+      <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a><a href="#precos">Preços</a><a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="container"><div class="hero-content">
+      <span class="eyebrow">SOLUÇÕES DIGITAIS PARA EMPRESAS</span>
+      <h1>A sua empresa merece <span>uma presença digital profissional.</span></h1>
+      <p>Criamos sites modernos, elegantes e adaptados a telemóveis para ajudar empresas a apresentar os seus serviços e conquistar oportunidades.</p>
+      <div class="hero-buttons"><a href="#contacto" class="btn">Solicitar orçamento</a><a href="#projetos" class="btn btn-outline">Conhecer projetos</a></div>
+    </div></div>
+  </section>
+
+  <section id="sobre"><div class="container about-grid">
+    <div class="about-image"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=85" alt="Ambiente profissional de trabalho" loading="lazy"></div>
+    <div class="about-text"><span class="eyebrow">QUEM SOMOS</span>
+      <h2>Transformamos ideias em experiências digitais.</h2>
+      <p>Somos uma agência dedicada à criação de websites profissionais para empresas, hotéis, hospedarias, lojas e restaurantes.</p>
+      <p>Acreditamos que cada negócio merece ser apresentado de forma moderna, organizada e acessível através da internet.</p>
+      <p>O nosso compromisso é desenvolver soluções digitais que facilitem a comunicação entre empresas e os seus clientes.</p>
+      <a href="#servicos" class="btn">Conhecer os serviços</a>
+    </div>
+  </div></section>
+
+  <section class="services" id="servicos"><div class="container">
+    <div class="section-heading"><small>O QUE FAZEMOS</small><h2>Os nossos serviços</h2><p>Soluções digitais para diferentes tipos de negócios.</p></div>
+    <div class="service-grid">
+      <article class="service-card"><div class="service-icon">🌐</div><h3>Sites empresariais</h3><p>Websites profissionais para apresentar a sua empresa, os seus serviços e contactos.</p></article>
+      <article class="service-card"><div class="service-icon">🏨</div><h3>Sites para hotéis</h3><p>Apresentação de quartos, fotografias, preços e pedidos de reserva pelo WhatsApp.</p></article>
+      <article class="service-card"><div class="service-icon">🛍️</div><h3>Catálogos digitais</h3><p>Mostre produtos, fotografias e preços para facilitar as consultas dos clientes.</p></article>
+      <article class="service-card"><div class="service-icon">🍽️</div><h3>Sites para restaurantes</h3><p>Cardápios digitais e pedidos encaminhados diretamente para o WhatsApp.</p></article>
+      <article class="service-card"><div class="service-icon">📱</div><h3>Design responsivo</h3><p>Sites preparados para funcionar em telemóveis, tablets e computadores.</p></article>
+      <article class="service-card"><div class="service-icon">🔧</div><h3>Manutenção de sites</h3><p>Atualização de informações, fotografias, conteúdos e assistência técnica.</p></article>
+    </div>
+  </div></section>
+
+  <section class="projects" id="projetos"><div class="container">
+    <div class="section-heading"><small>PORTFÓLIO</small><h2>Projetos demonstrativos</h2><p>Exemplos de soluções que podemos desenvolver para diferentes negócios.</p></div>
+    <div class="project-grid">
+      <article class="project-card"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=85" alt="Hotel moderno" loading="lazy"><div class="project-info"><span class="project-label">DEMONSTRAÇÃO</span><h3>Hotel Horizonte</h3><p>Site de hotel com quartos, galeria e pedidos de reserva pelo WhatsApp.</p></div></article>
+      <article class="project-card"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=85" alt="Loja moderna" loading="lazy"><div class="project-info"><span class="project-label">IDEIA DE PROJETO</span><h3>Loja Digital</h3><p>Catálogo de produtos com fotografias, preços e contacto direto.</p></div></article>
+      <article class="project-card"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Restaurante elegante" loading="lazy"><div class="project-info"><span class="project-label">IDEIA DE PROJETO</span><h3>Restaurante Sabor</h3><p>Cardápio digital com apresentação de pratos e pedidos online.</p></div></article>
+    </div>
+  </div></section>
+
+  <section class="pricing" id="precos"><div class="container">
+    <div class="section-heading"><small>PLANOS E ORÇAMENTOS</small><h2>Escolha a solução ideal</h2><p>Valores iniciais demonstrativos, sujeitos à confirmação do orçamento.</p></div>
+    <div class="price-grid">
+      <article class="price-card"><h3>Essencial</h3><div class="price-value">50.000 Kz</div><p>Para pequenos negócios.</p><ul><li>Site institucional simples</li><li>Design adaptado a telemóveis</li><li>Informações da empresa</li><li>Botão de WhatsApp</li><li>Contactos e localização</li></ul><a href="#contacto" class="btn plan-link" data-plan="Essencial">Solicitar orçamento</a></article>
+      <article class="price-card featured"><h3>Profissional</h3><div class="price-value">90.000 Kz</div><p>Para empresas em crescimento.</p><ul><li>Todas as opções do Essencial</li><li>Galeria de fotografias</li><li>Catálogo de serviços</li><li>Formulário de contacto</li><li>Mais páginas e conteúdos</li></ul><a href="#contacto" class="btn plan-link" data-plan="Profissional">Solicitar orçamento</a></article>
+      <article class="price-card"><h3>Premium</h3><div class="price-value">150.000 Kz</div><p>Para projetos mais completos.</p><ul><li>Todas as opções do Profissional</li><li>Catálogo avançado</li><li>Funcionalidades personalizadas</li><li>Formulários avançados</li><li>Configuração inicial de SEO</li></ul><a href="#contacto" class="btn plan-link" data-plan="Premium">Solicitar orçamento</a></article>
+    </div>
+    <p class="notice" style="text-align:center">Domínio, alojamento, serviços externos e funcionalidades especiais podem ter custos adicionais.</p>
+  </div></section>
+
+  <section class="contact" id="contacto"><div class="container">
+    <div class="section-heading"><small>FALE CONNOSCO</small><h2>Vamos criar o seu próximo projeto?</h2><p>Conte-nos a sua ideia e solicite um orçamento.</p></div>
+    <div class="contact-grid">
+      <div class="contact-info"><h3>Estamos prontos para ajudar.</h3>
+        <p>Se pretende criar um site para a sua empresa, hotel, loja ou restaurante, entre em contacto connosco.</p>
+        <div class="contact-item">📍 Angola</div>
+        <div class="contact-item">📞 <a href="tel:+244923560881">+244 923 560 881 — Ligar</a></div>
+        <div class="contact-item">💬 <a href="https://wa.me/244923560881" target="_blank" rel="noopener">Conversar pelo WhatsApp</a></div>
+        <div class="social-area"><h4>Partilhe o nosso site</h4>
+          <div class="social-buttons">
+            <button class="social-btn" type="button" id="shareNative">Partilhar</button>
+            <button class="social-btn" type="button" id="shareFacebook">Facebook</button>
+            <button class="social-btn" type="button" id="shareWhatsApp">WhatsApp</button>
+            <button class="social-btn" type="button" id="copyLink">Copiar ligação</button>
+          </div>
+          <p class="notice" style="color:#d3ddd5">Use “Partilhar” para enviar também para Instagram, TikTok e outras aplicações disponíveis no seu telemóvel.</p>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <h3>Peça o seu orçamento</h3>
+        <label for="name">Nome</label><input id="name" name="name" type="text" placeholder="O seu nome" required maxlength="80">
+        <label for="phone">Telefone</label><input id="phone" name="phone" type="tel" placeholder="O seu número de telefone" required maxlength="30">
+        <label for="service">Serviço pretendido</label>
+        <select id="service" name="service" required><option value="">Selecione um serviço</option><option>Site empresarial</option><option>Site para hotel</option><option>Catálogo digital</option><option>Site para restaurante</option><option>Manutenção de site</option><option>Outro projeto</option></select>
+        <label for="plan">Plano pretendido</label>
+        <select id="plan" name="plan"><option value="Ainda não decidi">Ainda não decidi</option><option>Essencial</option><option>Profissional</option><option>Premium</option></select>
+        <label for="message">Conte-nos sobre o seu projeto</label><textarea id="message" name="message" placeholder="Descreva brevemente o que pretende..." maxlength="1000"></textarea>
+        <button class="btn" type="submit">Enviar pedido pelo WhatsApp</button>
+        <p class="notice">O formulário abre o WhatsApp com a mensagem preenchida. Não guarda os dados neste site.</p>
+      </form>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="container">
+  <a href="#inicio" class="logo">AGÊNCIA DIGITAL<span>CRIAÇÃO DE SITES</span></a>
+  <div class="footer-links"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#precos">Preços</a><a href="#contacto">Contacto</a></div>
+  <p>© <span id="year"></span> Agência Digital. Todos os direitos reservados.</p>
+  <p>Contacto: +244 923 560 881</p>
+</div></footer>
+
+<a class="whatsapp" href="https://wa.me/244923560881" target="_blank" rel="noopener" aria-label="Contactar pelo WhatsApp">☏</a>
+
+<script>
+"use strict";
+const PHONE = "244923560881";
+const SITE_TITLE = "Agência Digital | Criação de Sites em Angola";
+
+function toggleMenu(){
+  const menu=document.getElementById("menu");
+  const button=document.getElementById("menuButton");
+  const opened=menu.classList.toggle("active");
+  button.setAttribute("aria-expanded",String(opened));
+}
+function closeMenu(){
+  document.getElementById("menu").classList.remove("active");
+  document.getElementById("menuButton").setAttribute("aria-expanded","false");
+}
+document.getElementById("menuButton").addEventListener("click",toggleMenu);
+document.querySelectorAll("#menu a").forEach(link=>link.addEventListener("click",closeMenu));
+document.getElementById("year").textContent=new Date().getFullYear();
+
+document.querySelectorAll(".plan-link").forEach(link=>{
+  link.addEventListener("click",()=>{
+    document.getElementById("plan").value=link.dataset.plan;
+  });
+});
+
+document.getElementById("contactForm").addEventListener("submit",event=>{
+  event.preventDefault();
+  const name=document.getElementById("name").value.trim();
+  const phone=document.getElementById("phone").value.trim();
+  const service=document.getElementById("service").value;
+  const plan=document.getElementById("plan").value;
+  const message=document.getElementById("message").value.trim();
+  if(!name||!phone||!service){
+    alert("Preencha o nome, telefone e serviço pretendido.");
+    return;
+  }
+  const text=[
+    "Olá! Gostaria de solicitar um orçamento.",
+    "Nome: "+name,
+    "Meu telefone: "+phone,
+    "Serviço: "+service,
+    "Plano: "+plan,
+    "Detalhes: "+(message||"Não informado")
+  ].join("\n");
+  window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(text),"_blank","noopener");
+});
+
+function getShareUrl(){
+  return window.location.href.split("#")[0];
+}
+document.getElementById("shareNative").addEventListener("click",async()=>{
+  const data={title:SITE_TITLE,text:"Conheça a nossa agência de criação de sites.",url:getShareUrl()};
+  if(navigator.share){
+ 
